@@ -1,0 +1,11 @@
+transaction_id,store,product,category,quantity,unit_price,sale_date
+1,Prosper,Wireless Mouse,Electronics,3,19.99,2026-06-01
+2,Prosper,Desk Lamp,Office,2,22.00,2026-06-01
+3,Frisco,Mechanical Keyboard,Electronics,1,79.99,2026-06-02
+4,Frisco,Notebook Set,Office,5,8.50,2026-06-02
+5,McKinney,USB-C Hub,Electronics,4,29.99,2026-06-03
+6,Prosper,Standing Desk Mat,Office,1,45.00,2026-06-03
+7,McKinney,Wireless Mouse,Electronics,2,19.99,2026-06-04
+8,Frisco,Desk Lamp,Office,3,22.00,2026-06-04
+9,Prosper,Mechanical Keyboard,Electronics,2,79.99,2026-06-05
+10,McKinney,Notebook Set,Office,6,8.50,2026-06-05
